@@ -1,8 +1,8 @@
 # makefun-patel-locksmith
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--hamsyh--missed--the--9--am--call--best--one--line--excuse--57aefe09-blue)](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
-[![rank](https://img.shields.io/badge/rank-LNT199%2Fmakefun--patel--locksmith-green)](https://github.com/LNT199/makefun-patel-locksmith)
-[![reward](https://img.shields.io/badge/reward-make.fun-orange)](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![make.fun · u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/LNT199/makefun-patel-locksmith/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/LNT199/makefun-patel-locksmith/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 
 A one-line excuse for missing a 9 a.m. call, involving a locked-out neighbour, her cat, and a locksmith.
 Running the script writes the line to entry.txt in the output directory and prints it with its character count.
