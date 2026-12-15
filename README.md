@@ -6,6 +6,7 @@
 
 A one-line excuse for missing a 9 a.m. call, involving a locked-out neighbour, her cat, and a locksmith.
 Running the script writes the line to entry.txt in the output directory and prints it with its character count.
+The neighbour is stuck in her slippers, her cat needs holding, and the locksmith sets the price of the delay.
 
 ## Run it
 
